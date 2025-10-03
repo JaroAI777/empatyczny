@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empatyczny Asystent Psychologiczny</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      background-color: #f0f4f8;
+    }
+
+    h1 {
+      color: #004080;
+    }
+
+    .widget-container {
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Empatyczny asystent psychologiczny</h1>
+  
+
+  <div class="widget-container">
+    <<elevenlabs-convai agent-id="GM3yyDMKOdAvQdICA9Hv"></elevenlabs-convai><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>>
+  </div>
+
+  <script src="https://elevenlabs.io/convai-widget/index.js" async type="text/javascript"></script>
+
+</body>
+</html>
